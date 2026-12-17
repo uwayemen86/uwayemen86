@@ -35,7 +35,7 @@ A Power BI project analysing financial performance, revenue, profitability, oper
 - Cleaned and analysed retail sales data using Microsoft Excel.
 - Used formulas, PivotTables and charts to identify sales trends.
 - Compared product and regional performance.
-[[View Excel Project](YOUR_EXCEL_SALES_ANALYSIS_LINK](https://github.com/uwayemen86/excel-sales-analysis))
+[[View Excel Project](https://github.com/uwayemen86/excel-sales-analysis))
 
 ### Retail Sales Analysis with SQL
 - Analysed 600 retail transactions using SQLite.
